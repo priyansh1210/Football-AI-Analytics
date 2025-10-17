@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+*.log
+*.pt  # optional if you want to use Git LFS for models later
+downloaded_videos/
+runs/
+evaluation_results/
+test_results/

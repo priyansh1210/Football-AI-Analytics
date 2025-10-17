@@ -1,0 +1,10 @@
+names:
+  0: player
+  1: referee
+  2: goalkeeper
+  3: ball
+nc: 4
+path: D:\Football AI Analytics
+test: test/images
+train: train/images
+val: valid/images
